@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLIPAURA AI - AI Video Clipping</title>
+
+<style>
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+body{
+  font-family:Arial,sans-serif;
+  background:#080812;
+  color:white;
+}
+
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 7%;
+  border-bottom:1px solid #222;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:bold;
+  color:#a855f7;
+}
+
+.login{
+  background:transparent;
+  color:white;
+  border:1px solid #555;
+  padding:10px 20px;
+  border-radius:20px;
+}
+
+.hero{
+  text-align:center;
+  padding:80px 20px;
+}
+
+.tag{
+  color:#a855f7;
+  font-size:13px;
+  font-weight:bold;
+  letter-spacing:2px;
+}
+
+h1{
+  font-size:48px;
+  margin:20px 0;
+}
+
+h1 span{
+  color:#a855f7;
+}
+
+.subtitle{
+  color:#aaa;
+  max-width:600px;
+  margin:auto;
+  line-height:1.6;
+}
+
+.upload{
+  margin:35px auto 15px;
+  max-width:500px;
+  padding:35px;
+  border:2px dashed #444;
+  border-radius:20px;
+  background:#11111c;
+}
+
+input{
+  width:100%;
+  color:white;
+}
+
+.generate{
+  margin-top:20px;
+  padding:14px 30px;
+  border:0;
+  border-radius:25px;
+  background:#a855f7;
+  color:white;
+  font-size:16px;
+  font-weight:bold;
+}
+
+.generate:disabled{
+  opacity:.4;
+}
+
+#status{
+  margin-top:20px;
+  color:#aaa;
+}
+
+.pricing{
+  padding:60px 7%;
+  text-align:center;
+}
+
+.pricing h2{
+  margin-bottom:30px;
+}
+
+.plans{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.plan{
+  background:#11111c;
+  border:1px solid #29293a;
+  border-radius:20px;
+  padding:30px;
+  width:280px;
+  text-align:left;
+}
+
+.plan.pro{
+  border:2px solid #a855f7;
+}
+
+.plan h3{
+  color:#a855f7;
+  margin-bottom:15px;
+}
+
+.plan h2{
+  margin-bottom:20px;
+}
+
+.plan p{
+  color:#bbb;
+  margin:12px 0;
+}
+
+.plan button{
+  width:100%;
+  padding:12px;
+  margin-top:15px;
+  border:0;
+  border-radius:20px;
+  background:#a855f7;
+  color:white;
+  font-weight:bold;
+}
+
+footer{
+  text-align:center;
+  padding:40px 20px;
+  color:#777;
+  border-top:1px solid #222;
+}
+
+@media(max-width:600px){
+  h1{
+    font-size:36px;
+  }
+
+  .hero{
+    padding:60px 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">✦ CLIPAURA AI</div>
+  <button class="login">Login</button>
+</header>
+
+<section class="hero">
+
+  <div class="tag">AI VIDEO CLIPPING TOOL</div>
+
+  <h1>
+    Turn Long Videos<br>
+    Into <span>Viral Clips</span>
+  </h1>
+
+  <p class="subtitle">
+    Upload your video and create short-form clips with AI-powered captions.
+  </p>
+
+  <div class="upload">
+    <input type="file" id="videoInput" accept="video/*">
+    <p id="fileName" style="margin-top:15px;color:#aaa;">
+      No video selected
+    </p>
+  </div>
+
+  <button class="generate" id="generateBtn" disabled>
+    ⚡ Generate Clips
+  </button>
+
+  <div id="status"></div>
+
+</section>
+
+<section class="pricing">
+
+  <h2>Choose Your Plan</h2>
+
+  <div class="plans">
+
+    <div class="plan">
+      <h3>FREE</h3>
+      <h2>$0</h2>
+
+      <p>✓ AI video clipping</p>
+      <p>✓ Auto captions</p>
+      <p>✓ 1080p export</p>
+
+      <button>Start Free</button>
+    </div>
+
+    <div class="plan pro">
+      <h3>PRO</h3>
+      <h2>$5/month</h2>
+
+      <p>✓ 3 videos/day</p>
+      <p>✓ AI clipping</p>
+      <p>✓ Auto captions</p>
+      <p>✓ 1080p included</p>
+
+      <button>Get Pro</button>
+    </div>
+
+    <div class="plan">
+      <h3>LIVE</h3>
+      <h2>$10/month</h2>
+
+      <p>✓ Live clipping</p>
+      <p>✓ 3 clips/day</p>
+      <p>✓ Auto captions</p>
+      <p>✓ 1080p export</p>
+
+      <button>Get Live</button>
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  © 2026 CLIPAURA AI — Turn Long Videos Into Viral Clips
+</footer>
+
+<script>
+
+const videoInput = document.getElementById("videoInput");
+const generateBtn = document.getElementById("generateBtn");
+const fileName = document.getElementById("fileName");
+const status = document.getElementById("status");
+
+videoInput.addEventListener("change", function(){
+
+  if(this.files.length > 0){
+
+    fileName.textContent = this.files[0].name;
+
+    generateBtn.disabled = false;
+
+    status.textContent = "Video ready. Click Generate Clips.";
+
+  }
+
+});
+
+generateBtn.addEventListener("click", function(){
+
+  status.textContent =
+  "🚀 AI clipping system will process your video here.";
+
+});
+
+</script>
+
+</body>
+</html>
