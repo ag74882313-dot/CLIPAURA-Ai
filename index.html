@@ -15,7 +15,7 @@
 body{
   font-family:Arial,sans-serif;
   background:#080812;
-  color:white;
+  color:#fff;
 }
 
 header{
@@ -23,33 +23,33 @@ header{
   justify-content:space-between;
   align-items:center;
   padding:20px 7%;
-  border-bottom:1px solid #222;
+  border-bottom:1px solid #252536;
 }
 
 .logo{
-  font-size:22px;
-  font-weight:bold;
+  font-size:21px;
+  font-weight:800;
   color:#a855f7;
 }
 
 .login{
   background:transparent;
-  color:white;
   border:1px solid #555;
-  padding:10px 20px;
+  color:#fff;
+  padding:9px 18px;
   border-radius:20px;
 }
 
 .hero{
   text-align:center;
-  padding:80px 20px;
+  padding:70px 20px;
 }
 
 .tag{
   color:#a855f7;
   font-size:13px;
-  font-weight:bold;
   letter-spacing:2px;
+  font-weight:bold;
 }
 
 h1{
@@ -63,30 +63,54 @@ h1 span{
 
 .subtitle{
   color:#aaa;
-  max-width:600px;
+  max-width:650px;
   margin:auto;
   line-height:1.6;
+  font-size:17px;
 }
 
-.upload{
-  margin:35px auto 15px;
-  max-width:500px;
-  padding:35px;
+.upload-box{
+  max-width:600px;
+  margin:35px auto 20px;
+  padding:35px 20px;
   border:2px dashed #444;
   border-radius:20px;
   background:#11111c;
 }
 
-input{
+input[type="file"]{
+  max-width:100%;
+}
+
+.controls{
+  max-width:600px;
+  margin:20px auto;
+  background:#11111c;
+  padding:22px;
+  border-radius:18px;
+}
+
+.controls label{
+  display:block;
+  color:#aaa;
+  margin-bottom:10px;
+}
+
+select{
   width:100%;
-  color:white;
+  padding:13px;
+  border-radius:10px;
+  background:#080812;
+  color:#fff;
+  border:1px solid #444;
+  font-size:16px;
 }
 
 .generate{
-  margin-top:20px;
-  padding:14px 30px;
+  margin-top:15px;
+  padding:15px 35px;
   border:0;
-  border-radius:25px;
+  border-radius:28px;
   background:#a855f7;
   color:white;
   font-size:16px;
@@ -98,8 +122,53 @@ input{
 }
 
 #status{
-  margin-top:20px;
+  margin-top:18px;
   color:#aaa;
+}
+
+.result{
+  display:none;
+  max-width:650px;
+  margin:30px auto;
+  background:#11111c;
+  border:1px solid #333;
+  border-radius:22px;
+  padding:28px;
+  text-align:left;
+}
+
+.result h2{
+  text-align:center;
+  margin-bottom:25px;
+}
+
+.score{
+  text-align:center;
+  font-size:48px;
+  font-weight:bold;
+  color:#a855f7;
+  margin:10px;
+}
+
+.label{
+  color:#999;
+  font-size:13px;
+  margin-top:20px;
+}
+
+.value{
+  margin-top:7px;
+  font-size:17px;
+  line-height:1.5;
+}
+
+.copy{
+  margin-top:8px;
+  padding:8px 15px;
+  border:1px solid #555;
+  background:transparent;
+  color:white;
+  border-radius:15px;
 }
 
 .pricing{
@@ -136,10 +205,6 @@ input{
   margin-bottom:15px;
 }
 
-.plan h2{
-  margin-bottom:20px;
-}
-
 .plan p{
   color:#bbb;
   margin:12px 0;
@@ -169,7 +234,7 @@ footer{
   }
 
   .hero{
-    padding:60px 20px;
+    padding:55px 18px;
   }
 }
 </style>
@@ -184,110 +249,4 @@ footer{
 
 <section class="hero">
 
-  <div class="tag">AI VIDEO CLIPPING TOOL</div>
-
-  <h1>
-    Turn Long Videos<br>
-    Into <span>Viral Clips</span>
-  </h1>
-
-  <p class="subtitle">
-    Upload your video and create short-form clips with AI-powered captions.
-  </p>
-
-  <div class="upload">
-    <input type="file" id="videoInput" accept="video/*">
-    <p id="fileName" style="margin-top:15px;color:#aaa;">
-      No video selected
-    </p>
-  </div>
-
-  <button class="generate" id="generateBtn" disabled>
-    ⚡ Generate Clips
-  </button>
-
-  <div id="status"></div>
-
-</section>
-
-<section class="pricing">
-
-  <h2>Choose Your Plan</h2>
-
-  <div class="plans">
-
-    <div class="plan">
-      <h3>FREE</h3>
-      <h2>$0</h2>
-
-      <p>✓ AI video clipping</p>
-      <p>✓ Auto captions</p>
-      <p>✓ 1080p export</p>
-
-      <button>Start Free</button>
-    </div>
-
-    <div class="plan pro">
-      <h3>PRO</h3>
-      <h2>$5/month</h2>
-
-      <p>✓ 3 videos/day</p>
-      <p>✓ AI clipping</p>
-      <p>✓ Auto captions</p>
-      <p>✓ 1080p included</p>
-
-      <button>Get Pro</button>
-    </div>
-
-    <div class="plan">
-      <h3>LIVE</h3>
-      <h2>$10/month</h2>
-
-      <p>✓ Live clipping</p>
-      <p>✓ 3 clips/day</p>
-      <p>✓ Auto captions</p>
-      <p>✓ 1080p export</p>
-
-      <button>Get Live</button>
-    </div>
-
-  </div>
-
-</section>
-
-<footer>
-  © 2026 CLIPAURA AI — Turn Long Videos Into Viral Clips
-</footer>
-
-<script>
-
-const videoInput = document.getElementById("videoInput");
-const generateBtn = document.getElementById("generateBtn");
-const fileName = document.getElementById("fileName");
-const status = document.getElementById("status");
-
-videoInput.addEventListener("change", function(){
-
-  if(this.files.length > 0){
-
-    fileName.textContent = this.files[0].name;
-
-    generateBtn.disabled = false;
-
-    status.textContent = "Video ready. Click Generate Clips.";
-
-  }
-
-});
-
-generateBtn.addEventListener("click", function(){
-
-  status.textContent =
-  "🚀 AI clipping system will process your video here.";
-
-});
-
-</script>
-
-</body>
-</html>
+  <
