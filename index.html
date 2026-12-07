@@ -15,7 +15,7 @@
 body{
   font-family:Arial,sans-serif;
   background:#080812;
-  color:#fff;
+  color:white;
 }
 
 header{
@@ -23,11 +23,11 @@ header{
   justify-content:space-between;
   align-items:center;
   padding:20px 7%;
-  border-bottom:1px solid #252536;
+  border-bottom:1px solid #252535;
 }
 
 .logo{
-  font-size:21px;
+  font-size:25px;
   font-weight:800;
   color:#a855f7;
 }
@@ -35,26 +35,26 @@ header{
 .login{
   background:transparent;
   border:1px solid #555;
-  color:#fff;
-  padding:9px 18px;
-  border-radius:20px;
+  color:white;
+  padding:10px 20px;
+  border-radius:25px;
 }
 
 .hero{
   text-align:center;
-  padding:70px 20px;
+  padding:65px 20px 30px;
 }
 
 .tag{
   color:#a855f7;
-  font-size:13px;
-  letter-spacing:2px;
+  font-size:14px;
+  letter-spacing:3px;
   font-weight:bold;
 }
 
 h1{
-  font-size:48px;
-  margin:20px 0;
+  font-size:46px;
+  margin:22px 0;
 }
 
 h1 span{
@@ -65,134 +65,147 @@ h1 span{
   color:#aaa;
   max-width:650px;
   margin:auto;
+  font-size:18px;
   line-height:1.6;
-  font-size:17px;
 }
 
 .upload-box{
-  max-width:600px;
-  margin:35px auto 20px;
-  padding:35px 20px;
+  max-width:680px;
+  margin:45px auto 20px;
+  padding:45px 20px;
   border:2px dashed #444;
-  border-radius:20px;
-  background:#11111c;
+  border-radius:25px;
+  background:#10101a;
 }
 
-input[type="file"]{
-  max-width:100%;
+input[type=file]{
+  color:white;
+  margin-bottom:20px;
 }
 
-.controls{
-  max-width:600px;
-  margin:20px auto;
-  background:#11111c;
-  padding:22px;
-  border-radius:18px;
-}
-
-.controls label{
-  display:block;
+#fileName{
   color:#aaa;
-  margin-bottom:10px;
+  margin:10px 0;
 }
 
-select{
+#videoPreview{
+  display:none;
   width:100%;
-  padding:13px;
-  border-radius:10px;
-  background:#080812;
-  color:#fff;
-  border:1px solid #444;
-  font-size:16px;
+  max-height:350px;
+  border-radius:15px;
+  margin-top:20px;
 }
 
 .generate{
-  margin-top:15px;
-  padding:15px 35px;
-  border:0;
-  border-radius:28px;
+  display:block;
+  margin:25px auto;
   background:#a855f7;
+  border:none;
   color:white;
-  font-size:16px;
+  font-size:17px;
   font-weight:bold;
+  padding:16px 45px;
+  border-radius:30px;
+  cursor:pointer;
 }
 
 .generate:disabled{
-  opacity:.4;
+  opacity:.45;
+  cursor:not-allowed;
 }
 
-#status{
-  margin-top:18px;
-  color:#aaa;
+.message{
+  text-align:center;
+  color:#ff6b6b;
+  font-weight:bold;
+  margin:15px;
 }
 
 .result{
   display:none;
-  max-width:650px;
-  margin:30px auto;
-  background:#11111c;
-  border:1px solid #333;
-  border-radius:22px;
-  padding:28px;
-  text-align:left;
+  max-width:680px;
+  margin:40px auto;
+  padding:30px;
+  background:#10101a;
+  border:1px solid #343445;
+  border-radius:25px;
 }
 
 .result h2{
-  text-align:center;
+  color:#a855f7;
   margin-bottom:25px;
 }
 
 .score{
   text-align:center;
-  font-size:48px;
-  font-weight:bold;
+  font-size:55px;
+  font-weight:800;
   color:#a855f7;
-  margin:10px;
+  margin:20px 0;
 }
 
-.label{
-  color:#999;
-  font-size:13px;
-  margin-top:20px;
+.score small{
+  display:block;
+  font-size:15px;
+  color:#aaa;
 }
 
-.value{
-  margin-top:7px;
-  font-size:17px;
-  line-height:1.5;
-}
-
-.copy{
-  margin-top:8px;
-  padding:8px 15px;
-  border:1px solid #555;
-  background:transparent;
-  color:white;
+.result-card{
+  background:#181824;
+  padding:20px;
   border-radius:15px;
+  margin-top:15px;
+}
+
+.result-card h3{
+  margin-bottom:10px;
+}
+
+.title-text{
+  font-size:20px;
+  font-weight:bold;
+}
+
+.hashtags{
+  color:#b76cff;
+  line-height:1.7;
+}
+
+.download{
+  display:block;
+  text-align:center;
+  margin-top:25px;
+  padding:14px;
+  background:#a855f7;
+  color:white;
+  text-decoration:none;
+  border-radius:25px;
+  font-weight:bold;
 }
 
 .pricing{
-  padding:60px 7%;
+  padding:50px 7%;
   text-align:center;
 }
 
 .pricing h2{
-  margin-bottom:30px;
+  font-size:36px;
+  margin-bottom:35px;
 }
 
 .plans{
   display:flex;
+  gap:25px;
   justify-content:center;
-  gap:20px;
   flex-wrap:wrap;
 }
 
 .plan{
-  background:#11111c;
-  border:1px solid #29293a;
-  border-radius:20px;
+  width:300px;
+  background:#10101a;
+  border:1px solid #30303d;
+  border-radius:25px;
   padding:30px;
-  width:280px;
   text-align:left;
 }
 
@@ -202,20 +215,26 @@ select{
 
 .plan h3{
   color:#a855f7;
-  margin-bottom:15px;
+  font-size:25px;
+}
+
+.price{
+  font-size:30px;
+  font-weight:bold;
+  margin:20px 0;
 }
 
 .plan p{
   color:#bbb;
-  margin:12px 0;
+  margin:14px 0;
 }
 
 .plan button{
   width:100%;
-  padding:12px;
+  padding:13px;
   margin-top:15px;
   border:0;
-  border-radius:20px;
+  border-radius:25px;
   background:#a855f7;
   color:white;
   font-weight:bold;
@@ -226,15 +245,21 @@ footer{
   padding:40px 20px;
   color:#777;
   border-top:1px solid #222;
+  margin-top:40px;
 }
 
 @media(max-width:600px){
   h1{
-    font-size:36px;
+    font-size:38px;
   }
 
-  .hero{
-    padding:55px 18px;
+  .subtitle{
+    font-size:16px;
+  }
+
+  .upload-box{
+    margin-left:15px;
+    margin-right:15px;
   }
 }
 </style>
@@ -249,4 +274,208 @@ footer{
 
 <section class="hero">
 
-  <
+  <div class="tag">AI VIDEO CLIPPING TOOL</div>
+
+  <h1>
+    Turn Long Videos<br>
+    Into <span>Viral Clips</span>
+  </h1>
+
+  <p class="subtitle">
+    Upload your video and discover short-form content ideas
+    with viral potential, titles and hashtags.
+  </p>
+
+  <div class="upload-box">
+
+    <input
+      type="file"
+      id="videoInput"
+      accept="video/*"
+    >
+
+    <p id="fileName">No video selected</p>
+
+    <video
+      id="videoPreview"
+      controls>
+    </video>
+
+  </div>
+
+  <p id="message" class="message"></p>
+
+  <button
+    id="generateBtn"
+    class="generate"
+    disabled>
+    ⚡ Generate Viral Clip
+  </button>
+
+</section>
+
+<section id="result" class="result">
+
+  <h2>🔥 Your Viral Clip Analysis</h2>
+
+  <div class="score">
+    <span id="score">99%</span>
+    <small>Viral Potential Score</small>
+  </div>
+
+  <div class="result-card">
+    <h3>🏷️ Suggested Viral Title</h3>
+    <p id="viralTitle" class="title-text">
+      This Moment Changed Everything 😱
+    </p>
+  </div>
+
+  <div class="result-card">
+    <h3>📌 Suggested Hashtags</h3>
+    <p class="hashtags">
+      #viral #shorts #trending #fyp #reels #viralvideo
+    </p>
+  </div>
+
+  <div class="result-card">
+    <h3>⏱️ Recommended Clip</h3>
+    <p>
+      15–60 seconds • Strong hook • Short-form optimized
+    </p>
+  </div>
+
+  <a href="#" class="download">
+    📥 Download Clip
+  </a>
+
+</section>
+
+<section class="pricing">
+
+  <h2>Choose Your Plan</h2>
+
+  <div class="plans">
+
+    <div class="plan">
+      <h3>FREE</h3>
+      <div class="price">$0</div>
+
+      <p>✓ AI video clipping</p>
+      <p>✓ Auto captions</p>
+      <p>✓ 1080p export</p>
+      <p>✓ Basic daily limit</p>
+
+      <button>Start Free</button>
+    </div>
+
+    <div class="plan pro">
+      <h3>PRO</h3>
+      <div class="price">$5/month</div>
+
+      <p>✓ 3 videos/day</p>
+      <p>✓ AI clipping</p>
+      <p>✓ Auto captions</p>
+      <p>✓ 1080p included</p>
+
+      <button>Get Pro</button>
+    </div>
+
+    <div class="plan">
+      <h3>LIVE</h3>
+      <div class="price">$10/month</div>
+
+      <p>✓ Live clipping</p>
+      <p>✓ 3 clips/day</p>
+      <p>✓ Auto captions</p>
+      <p>✓ 1080p export</p>
+
+      <button>Get Live</button>
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  © 2026 CLIPAURA AI — Turn Long Videos Into Viral Clips
+</footer>
+
+<script>
+
+const videoInput = document.getElementById("videoInput");
+const videoPreview = document.getElementById("videoPreview");
+const fileName = document.getElementById("fileName");
+const generateBtn = document.getElementById("generateBtn");
+const message = document.getElementById("message");
+const result = document.getElementById("result");
+const viralTitle = document.getElementById("viralTitle");
+
+videoInput.addEventListener("change", function(){
+
+  message.textContent = "";
+  result.style.display = "none";
+
+  const file = this.files[0];
+
+  if(!file){
+    generateBtn.disabled = true;
+    fileName.textContent = "No video selected";
+    return;
+  }
+
+  fileName.textContent = file.name;
+
+  const url = URL.createObjectURL(file);
+  videoPreview.src = url;
+  videoPreview.style.display = "block";
+
+  videoPreview.onloadedmetadata = function(){
+
+    const duration = videoPreview.duration;
+
+    if(duration > 60){
+
+      message.textContent =
+        "❌ Maximum video length is 60 seconds.";
+
+      generateBtn.disabled = true;
+
+    }else{
+
+      message.textContent =
+        "✓ Video ready — maximum 60 seconds allowed.";
+
+      message.style.color = "#7CFF9B";
+      generateBtn.disabled = false;
+    }
+  };
+
+});
+
+generateBtn.addEventListener("click", function(){
+
+  result.style.display = "block";
+
+  const titles = [
+    "This Moment Changed Everything 😱",
+    "You Won't Believe What Happened Next 🔥",
+    "The Most Unexpected Moment Ever 😳",
+    "This Is Why Everyone Is Talking About It 🚀",
+    "Wait Until You See What Happens Next 👀"
+  ];
+
+  const randomTitle =
+    titles[Math.floor(Math.random()*titles.length)];
+
+  viralTitle.textContent = randomTitle;
+
+  result.scrollIntoView({
+    behavior:"smooth"
+  });
+
+});
+
+</script>
+
+</body>
+</html>
